@@ -153,6 +153,7 @@ A Retrieval-Augmented Generation assistant for confidential HR, handbook and com
 <!-- AUTO-PROJECTS-START -->
 | Project | What it is |
 |---|---|
+| **[Bahn Atlas](https://github.com/Aditya74747/bahn-atlas)**<br><sub>Python · Nov 2026</sub> | An open-source project on GitHub. |
 | **[DAX Intraday Analysis](https://github.com/Aditya74747/dax-intraday-analysis)**<br><sub>Python · Nov 2026</sub> | Backtesting study of when to invest in Germany's DAX index (^GDAXI). Tests lump sum vs. monthly buying, dip-buying, weekday and hour-of-day timing on 17 years of daily…<br>`backtesting` `dax` `financial-analysis` |
 | **[Termite Swarm Cooling](https://github.com/Aditya74747/termite-swarm-cooling)**<br><sub>HTML · Oct 2026</sub> | Swarm intelligence simulation of self-organising data center cooling, inspired by termite mounds. 24 rack agents coordinate through stigmergy with no central controller…<br>`cooling` `data-center` `emergent-behavior` · [Live demo](https://aditya74747.github.io/termite-swarm-cooling/) |
 | **[AutoPartsIMS](https://github.com/Aditya74747/AutoPartsIMS)**<br><sub>Java · Oct 2026</sub> | Desktop inventory management system for automotive spare parts, built with Java Swing and MySQL. Includes role-based access, triggers, stored procedures and transactions.<br>`database` `desktop-app` `inventory-management` |
