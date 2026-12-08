@@ -27,6 +27,8 @@ jobs:
 
             // Projects that already have their own section in the README.
             const featured = [
+              'bahn-atlas-info',
+              'apertus-basel',
               'kilowise',
               'lorawan-gateway-planner',
               'mcp-agent-database',
