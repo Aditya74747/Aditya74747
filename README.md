@@ -213,7 +213,7 @@ A Retrieval-Augmented Generation assistant for confidential HR, handbook and com
 - Developed OCR-based datasets and batch ML pipelines that deliver predictive member insights to the company's app.
 - Built an LLM-based NLP pipeline with text embeddings to extract, categorise and summarise customer feedback from social media.
  
-**☁️ Application Developer · Accenture**
+**☁️ AI Application Developer · Accenture**
 <br><sub>Pune, India · Oct 2024 – Feb 2025</sub>
  
 - Integrated Generative AI features into enterprise applications with OpenAI APIs and LangChain.
