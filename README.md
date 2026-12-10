@@ -220,13 +220,6 @@ A Retrieval-Augmented Generation assistant for confidential HR, handbook and com
 - Built wrappers around foundation models to bring enterprise data into GenAI pipelines securely.
 - Implemented input/output filtering for user-facing AI chatbots, following GDPR-aligned data protection practices.
  
-**🎓 Data Science Specialist · Skyrise Education**
-<br><sub>Remote · Mar 2023 – Sep 2024</sub>
- 
-- Built and optimised ML classification models that predict student enrollment and course drop-out.
-- Built preprocessing and feature-extraction pipelines with Pandas, NumPy and SQL for student behaviour data.
-- Wrote data-ingestion scripts into the existing CRM, following Agile and clean-code practices.
- 
 ---
  
 ## 🎓 Education & recognition
