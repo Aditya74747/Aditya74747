@@ -196,6 +196,7 @@ A Retrieval-Augmented Generation assistant for confidential HR, handbook and com
 <!-- AUTO-PROJECTS-START -->
 | Project | What it is |
 |---|---|
+| **[Docflow](https://github.com/Aditya74747/docflow)**<br><sub>Python · Dec 2026</sub> | An open-source project on GitHub. |
 | **[Deploy Pilot](https://github.com/Aditya74747/deploy-pilot)**<br><sub>Python · Dec 2026</sub> | DeployPilot: AI-assisted canary releases for microservices. Traefik sends a small share of traffic to a new version while Prometheus collects metrics from both. An AI… |
 | **[DAX Intraday Analysis](https://github.com/Aditya74747/dax-intraday-analysis)**<br><sub>Python · Nov 2026</sub> | Backtesting study of when to invest in Germany's DAX index (^GDAXI). Tests lump sum vs. monthly buying, dip-buying, weekday and hour-of-day timing on 17 years of daily…<br>`backtesting` `dax` `financial-analysis` |
 | **[Termite Swarm Cooling](https://github.com/Aditya74747/termite-swarm-cooling)**<br><sub>HTML · Oct 2026</sub> | Swarm intelligence simulation of self-organising data center cooling, inspired by termite mounds. 24 rack agents coordinate through stigmergy with no central controller…<br>`cooling` `data-center` `emergent-behavior` · [Live demo](https://aditya74747.github.io/termite-swarm-cooling/) |
