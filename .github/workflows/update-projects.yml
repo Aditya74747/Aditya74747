@@ -36,11 +36,16 @@ jobs:
               'hr-policy-rag'
             ];
 
+            // Ignore case, hyphens and underscores when matching hidden repos.
+            const normalize = name => name.toLowerCase().replace(/[-_]/g, '');
+
             // Repos that are never listed (the portfolio is linked at the top instead).
             const hidden = [
-              context.repo.owner.toLowerCase(),
-              `${context.repo.owner.toLowerCase()}.github.io`
-            ];
+              context.repo.owner,
+              `${context.repo.owner}.github.io`,
+              'jobwatcher',
+              'minijobwatcher'
+            ].map(normalize);
 
             // Topics that say nothing about the project itself.
             const plainTopics = [
@@ -65,7 +70,7 @@ jobs:
                 !repo.fork &&
                 !repo.archived &&
                 !repo.private &&
-                !hidden.includes(repo.name.toLowerCase()) &&
+                !hidden.includes(normalize(repo.name)) &&
                 !featured.includes(repo.name) &&
                 !(repo.topics || []).includes('hide-from-portfolio')
               )
