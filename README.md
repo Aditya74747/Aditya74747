@@ -31,7 +31,7 @@
  
 ## 👋 About me
  
-I'm a Machine Learning Engineer with **3+ years** of experience taking machine learning, deep learning and Generative AI from raw data to production.
+I'm a Machine Learning Engineer with **2+ years** of experience taking machine learning, deep learning and Generative AI from raw data to production.
  
 I've built churn-prediction systems for **250,000+ members**, automated ML and data pipelines, integrated foundation models into enterprise applications, engineered AI agents that ask before they act, and launched [Bahn-Atlas](https://bahnatlas.org), a live public-transport app for all of Germany. I care about reliability, privacy and AI you can actually check.
  
