@@ -265,4 +265,3 @@ I'm open to opportunities and collaborations in applied machine learning, Genera
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@apghatage)
  
 </div>
- 
