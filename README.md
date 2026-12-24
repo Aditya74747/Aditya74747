@@ -120,6 +120,7 @@ Finds where a company's IT wastes money and energy. For the sample company in th
 <!-- AUTO-PROJECTS-START -->
 | Project | What it is |
 |---|---|
+| **[Fulltimejobwatcher](https://github.com/Aditya74747/fulltimejobwatcher)**<br><sub>Python · Dec 2026</sub> | Phone alerts for new full-time IT, software, data and AI jobs in Germany, Austria, Switzerland and France |
 | **[Deploy Pilot](https://github.com/Aditya74747/deploy-pilot)**<br><sub>Python · Dec 2026</sub> | DeployPilot: AI-assisted canary releases for microservices. Traefik sends a small share of traffic to a new version while Prometheus collects metrics from both. |
 | **[DAX Intraday Analysis](https://github.com/Aditya74747/dax-intraday-analysis)**<br><sub>Python · Nov 2026</sub> | Backtesting study of when to invest in Germany's DAX index (^GDAXI).<br>`backtesting` `dax` `financial-analysis` |
 | **[Termite Swarm Cooling](https://github.com/Aditya74747/termite-swarm-cooling)**<br><sub>HTML · Oct 2026</sub> | Swarm intelligence simulation of self-organising data center cooling, inspired by termite mounds. 24 rack agents coordinate through stigmergy with no central controller…<br>`cooling` `data-center` `emergent-behavior` · [Live demo](https://aditya74747.github.io/termite-swarm-cooling/) |
