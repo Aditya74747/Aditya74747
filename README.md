@@ -120,6 +120,7 @@ Finds where a company's IT wastes money and energy. For the sample company in th
 <!-- AUTO-PROJECTS-START -->
 | Project | What it is |
 |---|---|
+| **[Jobwatcher India](https://github.com/Aditya74747/jobwatcher-india)**<br><sub>Python · Dec 2026</sub> | An open-source project on GitHub. |
 | **[Feedback Lens](https://github.com/Aditya74747/feedback-lens)**<br><sub>Python · Dec 2026</sub> | Originally built as a set of notebooks in September 2025; rebuilt as a full application in December 2026. |
 | **[Fulltimejobwatcher](https://github.com/Aditya74747/fulltimejobwatcher)**<br><sub>Python · Dec 2026</sub> | Phone alerts for new full-time IT, software, data and AI jobs in Germany, Austria, Switzerland and France |
 | **[Deploy Pilot](https://github.com/Aditya74747/deploy-pilot)**<br><sub>Python · Dec 2026</sub> | DeployPilot: AI-assisted canary releases for microservices. Traefik sends a small share of traffic to a new version while Prometheus collects metrics from both. |
